@@ -1,0 +1,10 @@
+CREATE DATABASE `gerenciador_tarefas`;
+USE `gerenciador_tarefas`;
+
+CREATE TABLE tarefa (
+id INT AUTO_INCREMENT PRIMARY KEY,
+titulo VARCHAR (100) NOT NULL,
+descricao TEXT,
+status VARCHAR (20) NOT NULL DEFAULT 'pendente',
+data_criacao TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
